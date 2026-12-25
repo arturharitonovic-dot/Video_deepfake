@@ -24,7 +24,7 @@
    pip install -r requirements.txt
 
 4. Запустите приложение:
-   .\.venv\Scripts\python.exe main.py
+   .venv\Scripts\python.exe main.py
 
 ## Веса модели
 
