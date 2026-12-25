@@ -1,0 +1,44 @@
+# Виртуальные окружения
+.venv/
+venv/
+env/
+ENV/
+
+# Кэш и байткод Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+
+# Секреты и локальные конфиги
+.env
+.env.*
+config.py
+*.key
+*.pem
+
+# IDE и редакторы
+.idea/
+.vscode/
+.classpath
+.project
+*.swp
+*.swo
+
+# Локальные данные, логи и временные видео
+data/
+dataset/
+datasets/
+*.log
+*.mp4
+*.avi
+*.mov
+*.mkv
+Thumbs.db
+.DS_Store
+dataset_full/
+raw_videos/
+
+weights/*.pth
