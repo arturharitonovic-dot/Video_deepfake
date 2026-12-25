@@ -25,3 +25,15 @@
 
 4. Запустите приложение:
    .\.venv\Scripts\python.exe main.py
+
+## Веса модели
+
+Обученные веса (`resnet18_deepfake.pth`) не хранятся в Git-истории репозитория и вынесены в GitHub Releases:
+
+1. Перейдите в раздел **Releases** репозитория и откройте релиз **`v1.0-weights`**.
+2. Скачайте файл `resnet18_deepfake.pth`.
+3. Поместите его по пути `weights/resnet18_deepfake.pth`.
+
+## Датасеты
+
+Папки с обучающими данными (`dataset/`, `dataset_full/`, `raw_videos/`) исключены через `.gitignore` и хранятся локально вне репозитория. Для подготовки данных используется `prepare_dataset.py`, для обучения — `train.py`.
